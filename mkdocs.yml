@@ -4,12 +4,14 @@ site_url: https://inceptools.github.io/python/
 repo_url: https://github.com/IncepTools/python
 repo_name: IncepTools/python
 edit_uri: edit/main/docs/
-copyright: Apache-2.0
+copyright: Apache-2.0 &middot; IncepTools, sponsored by DataDack
 
 docs_dir: docs
 
 theme:
   name: material
+  logo: assets/logo.svg
+  favicon: assets/favicon.png
   features:
     - navigation.sections
     - navigation.top
@@ -22,10 +24,17 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
+      primary: custom
+      accent: custom
       toggle: { icon: material/weather-night, name: Dark mode }
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
+      primary: custom
+      accent: custom
       toggle: { icon: material/weather-sunny, name: Light mode }
+
+extra_css:
+  - assets/brand.css
 
 markdown_extensions:
   - admonition
